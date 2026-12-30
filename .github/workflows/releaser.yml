@@ -1,0 +1,14 @@
+name: releaser
+on:
+  workflow_dispatch:
+    inputs:
+      withdraw:
+        type: string
+permissions:
+  contents: write
+jobs:
+  releaser:
+    uses: you-had-one-job/betterci/.github/workflows/betterci-releaser.yml@release-lists-test
+    with:
+      withdraw: ${{ inputs.withdraw }}
+    secrets: inherit

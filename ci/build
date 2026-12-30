@@ -1,0 +1,3 @@
+set -eu
+mkdir -p "$CI_DIST"
+echo "hello from $GITHUB_REF_NAME" > "$CI_DIST/hello.txt"

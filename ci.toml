@@ -1,0 +1,12 @@
+image = "docker.io/library/python:3.15"
+timeout = 300
+
+[hooks]
+check = "true"
+
+[release]
+build = "sh ci/build"
+verify = "sh -c 'cd \"$CI_DIST\" && sha256sum -c SHA256SUMS'"
+
+[releaser]
+roots = "ci/releaser"

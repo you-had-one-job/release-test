@@ -1,0 +1,11 @@
+name: release
+on:
+  push:
+    tags: ["v*"]
+permissions:
+  contents: write
+  packages: read
+jobs:
+  release:
+    uses: you-had-one-job/betterci/.github/workflows/betterci-release.yml@release-lists-test
+    secrets: inherit
