@@ -1,0 +1,7 @@
+name: base-proof
+on:
+  push:
+    branches: ["base-proof*"]
+jobs:
+  check:
+    uses: you-had-one-job/betterci/.github/workflows/betterci-check.yml@5d3aeea9b1ab4f2636570209bd2eb304c358d8c3
